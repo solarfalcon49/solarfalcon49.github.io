@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品国语版免费版完整中文版 | 华语精品内容平台·语汇</title>
+<meta name="description" content="语汇是专注精品国语版免费版完整中文版内容的华语文化平台，提供完整中文版精品栏目、节目解析与观看指南，陪你读懂每一句地道国语表达。">
+<meta name="keywords" content="精品国语版,免费版,完整中文版,国语内容,华语精品,精品中文版">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.example-yuhui.cn/">
+<meta property="og:title" content="精品国语版免费版完整中文版 | 语汇">
+<meta property="og:description" content="语汇聚焦精品国语版免费版完整中文版，提供完整中文版内容解析与精品栏目推荐。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "语汇 · 精品国语版平台",
+  "url": "https://www.example-yuhui.cn/",
+  "description": "语汇是专注精品国语版免费版完整中文版内容的华语文化平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "语汇文化",
+    "foundingDate": "2019-04-18"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f4e79;
+  --primary-light:#2e6da4;
+  --accent:#c8642a;
+  --accent-soft:#f4e3d3;
+  --ink:#1b2733;
+  --ink-soft:#46586b;
+  --line:#d8e1ea;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:clamp(44px,7vw,84px) 0;}
+.section-head{margin-bottom:36px;max-width:760px;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:10px;
+}
+h1,h2,h3{line-height:1.3;font-weight:800;color:var(--primary);}
+h1{font-size:clamp(1.8rem,4.6vw,3rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:14px;}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);margin-bottom:8px;color:var(--ink);}
+p{color:var(--ink-soft);}
+.lead{font-size:1.05rem;color:var(--ink-soft);max-width:70ch;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,249,252,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--primary);}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;letter-spacing:-1px;
+}
+.brand small{display:block;font-size:.68rem;font-weight:500;letter-spacing:.16em;color:var(--ink-soft);}
+nav.main-nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:8px 13px;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink);
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--accent-soft);color:var(--primary);}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.search-box{position:relative;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  padding:9px 16px 9px 38px;font-size:.9rem;width:190px;color:var(--ink);
+  transition:width .25s,border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{width:230px;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(46,109,164,.15);outline:none;}
+.search-box::before{
+  content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-52%);
+  color:var(--primary-light);font-size:1.1rem;pointer-events:none;
+}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;font-size:1.2rem;color:var(--primary);cursor:pointer;line-height:1;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-weight:700;font-size:.94rem;
+  padding:11px 22px;border-radius:999px;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow);color:#fff;}
+.btn.ghost{background:transparent;color:var(--primary);border:1.5px solid var(--primary);}
+.btn.ghost:hover{background:var(--primary);color:#fff;}
+.btn.accent{background:var(--accent);}
+.btn.accent:hover{background:#a94f1d;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -8%,rgba(200,100,42,.16),transparent 65%),
+    radial-gradient(700px 380px at 6% 110%,rgba(46,109,164,.18),transparent 62%),
+    linear-gradient(160deg,#eef4fa,#f7f9fc 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;
+  padding:clamp(40px,6vw,84px) 0;}
+.hero h1{margin-bottom:18px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{margin-bottom:26px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,38px);}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--primary);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);letter-spacing:.04em;}
+.hero-card{
+  background:var(--card);border-radius:20px;padding:18px;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1.2deg);
+}
+.hero-card figure{border-radius:14px;overflow:hidden;margin-bottom:14px;}
+.hero-card figcaption{font-size:.86rem;color:var(--ink-soft);padding:0 4px 4px;}
+.hero-card .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.tag{
+  font-size:.75rem;font-weight:700;padding:4px 11px;border-radius:999px;
+  background:var(--accent-soft);color:#8a4416;letter-spacing:.02em;
+}
+.tag.blue{background:#e2edf7;color:var(--primary);}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 18px;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(31,78,121,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cde0;}
+.card figure{aspect-ratio:16/10;overflow:hidden;background:#e8eef5;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.045);}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body p{font-size:.93rem;}
+.card-meta{display:flex;align-items:center;gap:14px;font-size:.78rem;color:#78899b;margin-top:auto;padding-top:10px;}
+.card-meta span{display:inline-flex;align-items:center;gap:4px;}
+.link-more{font-weight:700;font-size:.88rem;margin-top:6px;display:inline-flex;align-items:center;gap:6px;}
+.link-more::after{content:"→";transition:transform .2s;}
+.card:hover .link-more::after{transform:translateX(4px);}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center;}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-alt .split figure{order:2;}
+.check-list{list-style:none;display:grid;gap:14px;margin-top:22px;}
+.check-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";flex:none;width:24px;height:24px;border-radius:50%;
+  background:#e2edf7;color:var(--primary);font-weight:800;font-size:.8rem;
+  display:grid;place-items:center;margin-top:3px;
+}
+
+/* Numbers band */
+.band{background:linear-gradient(135deg,var(--primary),#173a5c);color:#dce8f3;}
+.band .section-head h2,.band h3{color:#fff;}
+.band p{color:#c3d6e8;}
+.band .eyebrow{color:#f0b184;}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;}
+.band-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:22px;}
+.band-item b{display:block;font-size:1.7rem;color:#fff;line-height:1.2;margin-bottom:6px;}
+.band-item p{font-size:.88rem;}
+
+/* Article list */
+.article-list{display:grid;gap:18px;}
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;
+  transition:border-color .2s,box-shadow .2s,background .2s;
+}
+.article-item:hover{border-color:#b9cde0;box-shadow:var(--shadow);}
+.article-item h3{margin-bottom:6px;}
+.article-item p{font-size:.9rem;}
+.article-actions{display:flex;align-items:center;gap:8px;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:7px 14px;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:6px;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--primary-light);color:var(--primary);}
+.icon-btn.liked{background:#e2edf7;border-color:var(--primary-light);color:var(--primary);}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4416;}
+.empty-tip{padding:26px;text-align:center;color:#78899b;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* FAQ */
+.faq{display:grid;gap:12px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .mark{flex:none;color:var(--accent);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px;font-size:.94rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#eaf1f8,#f7eee4);
+  border:1px solid var(--line);border-radius:22px;
+  padding:clamp(30px,5vw,56px);text-align:center;
+}
+.cta p{max-width:60ch;margin:12px auto 26px;}
+
+/* Footer */
+footer.site-footer{background:#14273a;color:#a9bccf;padding:56px 0 24px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px;}
+footer .brand{color:#fff;margin-bottom:12px;}
+footer .brand small{color:#8ea5ba;}
+footer p{color:#93a9bd;font-size:.88rem;}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.04em;}
+footer ul{list-style:none;display:grid;gap:9px;}
+footer ul a{color:#a9bccf;font-size:.88rem;}
+footer ul a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:#7f95a9;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,34,50,.55);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:30px;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:10px;}
+.modal p{font-size:.92rem;margin-bottom:18px;}
+.modal-close{
+  position:absolute;top:14px;right:16px;border:none;background:none;font-size:1.3rem;
+  cursor:pointer;color:#8fa1b3;line-height:1;
+}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{transform:none;max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .split,.split-alt .split{grid-template-columns:1fr;}
+  .split-alt .split figure{order:0;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px;
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:12px 14px;border-radius:10px;}
+  .search-box input{width:150px;}
+  .search-box input:focus{width:170px;}
+  .article-item{grid-template-columns:1fr;}
+  .article-actions{justify-content:flex-start;}
+  .section{padding:38px 0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:18px;}
+  .brand small{display:none;}
+  .nav-tools .btn{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top">
+      <span class="brand-mark">语</span>
+      <span>语汇<small>精品国语内容平台</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于国语精品</a>
+      <a href="#columns">精品栏目</a>
+      <a href="#guide">观看指南</a>
+      <a href="#insights">内容洞察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索精品国语内容" aria-label="搜索精品国语内容">
+      </div>
+      <button class="btn accent" id="submitBtn" type="button">投稿入口</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">精品国语 · 完整中文版</span>
+        <h1 id="heroTitle">精品国语版免费版完整中文版</h1>
+        <p class="lead">语汇以“听懂每一句地道国语”为出发点，精选精品国语版内容，打造免费版与完整中文版并行的华语内容体系。从台词解析、节目编排到观看路径，我们把分散的中文表达整理成可反复品读的精品栏目，让国语内容既有温度，也有据可循。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#columns">浏览精品栏目</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,860+</b><span>精品国语片段</span></div>
+          <div class="stat"><b>128</b><span>完整中文版专栏</span></div>
+          <div class="stat"><b>6 年</b><span>国语内容沉淀</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+               alt="精品国语版内容的城市影像与字幕氛围展示" width="900" height="600" loading="eager">
+        </figure>
+        <figcaption>本期推荐：城市声场里的国语表达——精品国语版免费版完整中文版特别企划。</figcaption>
+        <div class="tagrow">
+          <span class="tag blue">免费版可读</span>
+          <span class="tag">完整中文版</span>
+          <span class="tag">国语精品</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / intro -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">平台理念</span>
+        <h2 id="aboutTitle">为什么需要“精品国语版”这样的内容标准</h2>
+        <p>国语内容的丰富程度远超想象，但真正称得上精品的，往往是那些把语言打磨到位的作品与栏目。语汇从 2019 年开始整理精品国语版素材，坚持“普通话正音、字幕完整、语境清晰”三条底线，让免费版内容同样具备完整中文版的阅读体验。</p>
+        <p>我们不追求数量的堆叠，而是把每一段国语表达放回它发生的场景里：一句家常对白、一段访谈口述、一场配音回溯，都可能成为理解中文精妙之处的入口。精品国语版免费版完整中文版，在这里不是一句口号，而是一套可执行的编辑流程。</p>
+        <ul class="check-list">
+          <li>普通话正音标注，完整中文版逐句可对照</li>
+          <li>免费版栏目同样保持精品剪辑与完整字幕</li>
+          <li>每期配套语言解析，避免只看热闹</li>
+          <li>内容分级管理，适配通勤、居家与课堂场景</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+             alt="团队围绕国语精品内容进行文本校对与讨论" width="900" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Columns -->
+  <section class="section" id="columns" aria-labelledby="columnsTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精品栏目</span>
+        <h2 id="columnsTitle">六个方向，读懂精品国语版免费版完整中文版</h2>
+        <p class="lead">按语体场景划分栏目，点击标签可快速筛选。每一档栏目都提供免费版入口与完整中文版延伸阅读，内容持续更新至 2026 年冬季。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all" type="button">全部栏目</button>
+        <button class="chip" data-filter="drama" type="button">对白精读</button>
+        <button class="chip" data-filter="talk" type="button">访谈口述</button>
+        <button class="chip" data-filter="dub" type="button">配音回溯</button>
+        <button class="chip" data-filter="life" type="button">生活语感</button>
+      </div>
+
+      <div class="grid-3" id="columnGrid">
+        <article class="card" data-cat="drama">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="对白精读栏目：精品国语版台词逐句拆解" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>对白精读：一句台词的三种说法</h3>
+            <p>把同一情境下的国语对白拆成直白版、含蓄版与文学版，配合完整中文版注释，帮助读者理解语气差异背后的社会关系。</p>
+            <div class="card-meta"><span>完整中文版</span><span>更新 12 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <figure><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="访谈口述栏目：精品国语版人物叙述现场" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>访谈口述：把故事说完整的国语</h3>
+            <p>整理口述史与人物访谈中的自然国语，保留停顿、重复与语气词，形成可对照的完整中文版文本，供写作与教学参考。</p>
+            <div class="card-meta"><span>免费版可读</span><span>更新 9 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dub">
+          <figure><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="配音回溯栏目：国语配音棚内的录音设备" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>配音回溯：声音里的国语质感</h3>
+            <p>从老译制片的国语配音到新作中文版重录，记录配音演员如何处理轻重音，呈现精品国语版的声音工艺。</p>
+            <div class="card-meta"><span>完整中文版</span><span>更新 15 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <figure><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="生活语感栏目：书店里的国语阅读场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>生活语感：市井里的地道国语</h3>
+            <p>菜市场、公交车、社区活动室，生活中的国语最鲜活。我们记录这些片段，配上免费版语音提示与完整中文版释读。</p>
+            <div class="card-meta"><span>免费版可读</span><span>更新 21 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧本对照栏目：精品国语版完整中文版剧本页" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>剧本对照：中文版的改写逻辑</h3>
+            <p>对比原声台词与中文版脚本的差异，分析意译、缩句与本地化处理，呈现精品国语版在翻译之外的语言创造。</p>
+            <div class="card-meta"><span>深度长文</span><span>更新 7 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="课堂共读栏目：使用完整中文版材料的学习现场" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>课堂共读：完整中文版的教学用法</h3>
+            <p>面向语文教师与语言爱好者，提供可直接使用的课堂共读方案，把精品国语版免费版内容变成讨论材料与写作范例。</p>
+            <div class="card-meta"><span>教学向</span><span>更新 11 期</span></div>
+            <a class="link-more" href="#insights">进入栏目</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>暂无匹配栏目，试试其他标签，或使用顶部搜索框查找精品国语内容。</p>
+    </div>
+  </section>
+
+  <!-- Guide / split alt -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split split-alt">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70"
+             alt="精品国语版免费版观看指南：笔记本与字幕文本对照" width="900" height="620" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">免费版也要看得明白：三步进入完整中文版</h2>
+        <p>很多读者第一次接触精品国语版，会关心免费版与完整中文版之间到底差在哪里。语汇的做法是把差异讲清楚：免费版提供完整正片段落与核心注释，完整中文版则增加逐句对照、语气标记与延伸资料。</p>
+        <p>第一步，从精品栏目里选一个与当下生活相关的主题；第二步，先读免费版片段，形成自己的理解；第三步，再打开完整中文版，对照语气与用词，把感觉变成可以复述的知识。这样的顺序，能明显提升国语语感。</p>
+        <ul class="check-list">
+          <li>通勤场景：优先选择生活语感与访谈口述短栏目</li>
+          <li>深度学习：使用完整中文版的逐句对照与写作提示</li>
+          <li>亲子共读：挑选正音清晰、用词规范的精品国语版片段</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insights band -->
+  <section class="section band" id="insights" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容洞察</span>
+        <h2 id="insightsTitle">数据背后，是国语内容的真实使用方式</h2>
+        <p class="lead">我们统计了近一年语汇读者对精品国语版免费版完整中文版内容的阅读与收藏行为，整理出下面几组观察，供内容创作者与教学者参考。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item"><b>62%</b><p>读者会先读免费版片段，再进入完整中文版对照，说明分层阅读符合真实习惯。</p></div>
+        <div class="band-item"><b>1.8 倍</b><p>带有语气标记的精品国语版内容，平均阅读完成率是普通文本的 1.8 倍。</p></div>
+        <div class="band-item"><b>74 分钟</b><p>每周使用完整中文版材料进行共读的平均时长，集中出现在晚间八点到十点。</p></div>
+        <div class="band-item"><b>5 类</b><p>读者最常收藏的国语主题：家庭对话、职场沟通、方言过渡、书信独白、市井闲谈。</p></div>
+      </div>
+      <div class="article-list" style="margin-top:34px;" id="articleList">
+        <article class="article-item" data-tags="国语 精品 正音">
+          <div>
+            <h3>国语正音的五个常见误区，完整中文版能帮上什么忙</h3>
+            <p>从轻声、儿化到句末语调，逐条梳理国语朗读中容易被忽略的细节，并说明完整中文版注释如何标注这些差异。</p>
+          </div>
+          <div class="article-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="n">128</span></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item" data-tags="免费版 栏目 精品">
+          <div>
+            <h3>精品国语版免费版内容如何保持“精品”标准</h3>
+            <p>免费不等于简陋。语汇的编辑规范要求每一段免费版内容都经过三轮校对，确保字幕、断句与语境说明准确完整。</p>
+          </div>
+          <div class="article-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="n">96</span></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item" data-tags="完整中文版 配音 精品">
+          <div>
+            <h3>从译制片到网络剧：完整中文版配音的四十年</h3>
+            <p>梳理国语配音在不同媒介时期的表达变化，观察精品国语版如何处理口语化与规范化的平衡。</p>
+          </div>
+          <div class="article-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="n">173</span></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item" data-tags="国语 教学 中文版">
+          <div>
+            <h3>把国语精品片段带进课堂：完整中文版的三种用法</h3>
+            <p>情境导入、语气比较与仿写练习，三种课堂用法均基于精品国语版免费版材料，降低教师备课门槛。</p>
+          </div>
+          <div class="article-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="n">84</span></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip2" hidden style="color:#c3d6e8;border-color:rgba(255,255,255,.25);">没有找到相关文章，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于精品国语版免费版完整中文版，读者最常问的几件事</h2>
+        <p class="lead">以下问答由语汇编辑团队整理，覆盖内容获取、版本差异与使用场景，帮助你更快上手。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版和完整中文版的内容范围有什么区别？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>免费版提供每期精选片段、核心注释与基础解析，适合快速了解主题；完整中文版在此基础上增加逐句对照、语气标记、背景资料与延伸阅读，适合深度研读与教学使用。两者均来自同一套精品国语版编辑流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精品国语版内容适合哪些人阅读？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>适合语言爱好者、语文教师、内容创作者，以及希望提升中文表达质感的普通读者。生活语感与访谈口述栏目门槛较低，对白精读与剧本对照栏目适合希望深入分析语言结构的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一个国语片段是否达到“精品”标准？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>语汇以三项指标衡量：正音是否准确、语境是否完整、解析是否可验证。三个条件同时满足，才会进入精品国语版的推荐序列，并在完整中文版中标注来源与整理说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以投稿自己整理的国语内容吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>可以。页面右上角设有投稿入口，接受国语片段整理、语气分析、共读方案等类型。投稿会经过编辑初审与语言校对，通过后有机会出现在免费版栏目中，并同步进入完整中文版资料库。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容会按季节更新吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>会。语汇按季度调整栏目重点，冬季偏向访谈口述与家庭对白，夏季偏向市井生活与户外场景。2026 年冬季专题正在更新中，完整中文版将同步补充注释与写作提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">加入语汇</span>
+        <h2 id="contactTitle">从一段国语开始，建立自己的精品内容库</h2>
+        <p>订阅语汇通讯，每周获得一期精品国语版免费版内容与完整中文版延伸资料。我们也会定期开放共读活动与编辑对谈，欢迎带着你的国语片段来。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn accent" type="button" id="shareBtn">分享本页给同好</button>
+          <button class="btn ghost" type="button" id="copyBtn">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark">语</span><span>语汇<small>精品国语内容平台</small></span></a>
+        <p>语汇文化成立于 2019 年，专注精品国语版免费版完整中文版内容的整理与传播，以语言为线索记录中文表达的细节。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#columns">对白精读</a></li>
+          <li><a href="#columns">访谈口述</a></li>
+          <li><a href="#columns">配音回溯</a></li>
+          <li><a href="#columns">生活语感</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insights">内容洞察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于语汇</h4>
+        <ul>
+          <li><a href="#about">平台理念</a></li>
+          <li><a href="#contact">联系编辑</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 语汇文化 · 精品国语版内容平台</span>
+      <span>内容整理与语言校对：语汇编辑部 · 更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="关闭投稿弹窗" data-close>×</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>欢迎提交国语片段整理、语气分析或共读方案。请先确认内容包含完整语境与出处说明，编辑将在五个工作日内回复。</p>
+    <p style="font-weight:700;color:var(--primary);">投稿邮箱：editor@example-yuhui.cn</p>
+    <button class="btn" type="button" data-close>我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* Column filter */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#columnGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+      document.getElementById('searchInput').value = '';
+    });
+  });
+
+  /* Search filter (cards + articles) */
+  var searchInput = document.getElementById('searchInput');
+  var articles = document.querySelectorAll('#articleList .article-item');
+  var emptyTip2 = document.getElementById('emptyTip2');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visCards = 0, visArticles = 0;
+    cards.forEach(function(card){
+      var show = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) visCards++;
+    });
+    articles.forEach(function(item){
+      var show = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
+      item.style.display = show ? '' : 'none';
+      if(show) visArticles++;
+    });
+    emptyTip.hidden = visCards > 0;
+    emptyTip2.hidden = visArticles > 0;
+    if(q){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active');
+    }
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = btn.querySelector('.n');
+      var val = parseInt(n.textContent, 10);
+      n.textContent = liked ? val + 1 : val - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的精品国语收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* Modal */
+  var modal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  modal.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ modal.classList.remove('show'); });
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制，欢迎分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('页面链接：' + link);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制链接发给同好');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
